@@ -1,0 +1,72 @@
+[
+  {
+    "source": "GAN_Lab_2_Report.pdf",
+    "chunk_id": 0,
+    "text_preview": "[page:1] Lab Report: GANs for 1D Signals and MNIST\nAuthor: Shangana Yadav     Date: September 03, 2025\nAbstract\nThis report presents two GAN implementations in Keras. First, a 1D GAN generates polynomial-like\ncurves on a fixed grid, using y=x\u00b2 as the exemplar target. Second, a DCGAN synthesizes\nMNIS"
+  },
+  {
+    "source": "GAN_Lab_2_Report.pdf",
+    "chunk_id": 1,
+    "text_preview": "G maps latent noise z ~ p(z) to samples aiming to fool D, while D classifies inputs as real or\nfake. The original objective uses binary cross-entropy. Stabilization strategies include label\nsmoothing, input noise, feature noise, balanced learning rates, and architectural choices such as\nDCGAN for im"
+  },
+  {
+    "source": "GAN_Lab_2_Report.pdf",
+    "chunk_id": 2,
+    "text_preview": "Real samples are curves Y where Y[i] =\nf(X[i]) + \u03b5, with f(x)=x\u00b2 by default and \u03b5 Gaussian noise for diversity. Curves are min-max normalized\nto [-1,1] for stable training. Optionally, a family of quadratics y=ax\u00b2+bx+c can be enabled. 2.2 Architecture\nGenerator: MLP with Dense layers (128\u2192256\u2192512) a"
+  },
+  {
+    "source": "GAN_Lab_2_Report.pdf",
+    "chunk_id": 3,
+    "text_preview": "Loss: binary cross-entropy. Regularization: real\nlabel smoothing (0.9), small Gaussian noise on real curves. We train for 2k\u201310k steps depending\non quality. We log D/G losses and plot generated curves periodically. 2.4 Results and Analysis\nQualitative: Generated curves converge toward a parabola-sha"
+  },
+  {
+    "source": "GAN_Lab_2_Report.pdf",
+    "chunk_id": 4,
+    "text_preview": "Failure modes: Mode collapse\n(identical curves), unstable loss oscillations. Remedies: more steps, WGAN-GP, lower LR. 3. Part B \u2014 DCGAN for MNIST\n3.1 Data and Preprocessing\nWe use MNIST 28\u00d728 grayscale digits. Pixel values are scaled to [-1,1] and batches are shuffled. If\noffline, set DATA_PATH to a"
+  },
+  {
+    "source": "GAN_Lab_2_Report.pdf",
+    "chunk_id": 5,
+    "text_preview": "Training uses small batches (128). 3.2 Architecture\nGenerator: Dense to 7\u00d77\u00d7256 followed by three Conv2DTranspose blocks (128, 64, 1) with\nBatchNorm and ReLU, tanh output. Discriminator: Two Conv2D blocks with LeakyReLU and\nDropout, Flatten + Dense(1,sigmoid). [page:2] 3.3 Training Setup\nOptimizers:"
+  },
+  {
+    "source": "GAN_Lab_2_Report.pdf",
+    "chunk_id": 6,
+    "text_preview": "We save sample grids every few hundred steps and track losses. 3.4 Results and Analysis\nExpected progression: initially noisy blobs, then stroke-like digits by ~10k steps, and cleaner digits\nby ~50k+ steps. Common issues: D overpowering G (raise G capacity / reduce D LR), mode\ncollapse (use noise va"
+  },
+  {
+    "source": "GAN_Lab_2_Report.pdf",
+    "chunk_id": 7,
+    "text_preview": "Appendix: How to Run\n\u2022\nOpen and run `GAN_1D_Polynomial_Keras.ipynb`. Increase EPOCHS for smoother curves;\nartifacts saved in `artifacts_poly_gan/`. \u2022\nOpen and run `DCGAN_MNIST_Keras.ipynb`. If offline, set DATA_PATH to a local `mnist.npz`. Generated samples saved in `artifacts_dcgan_mnist/`. \u2022\nEnsur"
+  },
+  {
+    "source": "Video Content for Radhika.docx",
+    "chunk_id": 0,
+    "text_preview": "Hello Everyone! We are Team Code Cartel 404, we are from Rajiv Gandhi Institute of Petroleum Technology and today we are going to present our innovative solution Man Mitra for Smart India Hackathon. Problem statement is 25092. Imagine being a college student today. You're balancing assignments, exam"
+  },
+  {
+    "source": "Video Content for Radhika.docx",
+    "chunk_id": 1,
+    "text_preview": "Millions of students across India feel this way, often in silence. They feel isolated, and the fear of judgment prevents them from reaching out. Existing solutions feel generic, they don't speak their language, and they don't understand their culture. Institutions want to help, but the system is bro"
+  },
+  {
+    "source": "Video Content for Radhika.docx",
+    "chunk_id": 2,
+    "text_preview": "A friend for the mind. We solve the Accessibility Gap and Pervasive Stigma with our 24/7, completely anonymous AI chatbot, \"Buddy.\" We reject Generic Solutions with a hyper-localized platform, where our AI and resources understand Indian culture and speak regional languages. We fight student Isolati"
+  },
+  {
+    "source": "Video Content for Radhika.docx",
+    "chunk_id": 3,
+    "text_preview": "Mann-Mitra is the only platform that takes a truly holistic approach. We believe that true wellness comes from feeling safe, supported, and prepared for the future. Our solution is a completely multilingual, gamified ecosystem that bridges the gap between mental health and employable skills. So, how"
+  },
+  {
+    "source": "Video Content for Radhika.docx",
+    "chunk_id": 4,
+    "text_preview": "Their first point of contact is \"Buddy,\" our 24/7 AI Chatbot. Buddy provides multilingual, voice-enabled mental health first-aid and can even rate the severity of a situation to suggest the next step. For professional help, our Confidential Counselling System offers secure booking for sessions with "
+  },
+  {
+    "source": "Video Content for Radhika.docx",
+    "chunk_id": 5,
+    "text_preview": "Alongside psychometric tools and guides, it offers modular, employable skill courses\u2014from coding to communication. This is also where we train and certify our peer supporters. And finally, our Admin Dashboard empowers institutions. It provides crisis alerts, student management tools, and personalize"
+  }
+]
