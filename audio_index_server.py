@@ -8,13 +8,13 @@ from sentence_transformers import SentenceTransformer
 import faiss
 import json
 import os
-model_path = r"C:\Users\rajsa\OneDrive\Desktop\RAG\models\vosk-model-small-en-us-0.15"
+model_path = r"C:\Users\SHREYAS URADE\Desktop\rag-project\models\vosk-model-small-en-us-0.15"
 print("Contents:", os.listdir(model_path))
 print("Full path exists:", os.path.exists(model_path))
 
 
 
-vosk_model = Model(r"C:\Users\rajsa\OneDrive\Desktop\RAG\models\vosk-model-small-en-us-0.15")
+vosk_model = Model(r"C:\Users\SHREYAS URADE\Desktop\rag-project\models\vosk-model-small-en-us-0.15")
 
 
 # Load FAISS index and metadata

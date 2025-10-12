@@ -1,0 +1,6 @@
+sentence-transformers
+faiss-cpu
+nltk
+python-docx
+PyMuPDF
+tqdm
